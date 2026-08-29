@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 # --- Hardcoded Values ---
-GEMINI_API_KEY = "AIzaSyCuRI-v53CGJuPh8LaQDqrVRI_Yo67VzoE"
+GEMINI_API_KEY = ""
 MODEL_PATH = "best.pt"
 
 st.title("SignSpeak")
